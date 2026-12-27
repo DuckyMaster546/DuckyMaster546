@@ -21,18 +21,22 @@ Analyst at Bruin Sports Analytics · Founder of SmartBins
 
 ## Team & collaborative contributions
 
-**[Bruin Recruiting Hub](https://github.com/dxx-912/UBS-Club-Hub)** (with Daniel Xing)
-- Built the Phase 3 Instagram sync ([PR #1](https://github.com/dxx-912/UBS-Club-Hub/pull/1), merged): each pipeline run reads clubs' recent public posts through Meta's Business Discovery API (Instagram Graph API) and sends them through the same extraction, dedupe and pending-review flow as websites.
-- Handled personal, private and missing accounts as skipped rather than failed, and kept the access token out of URLs and logs.
-- Added 18 tests for the Instagram client, handle normalization and error handling; the suite passed 111 tests with lint, typecheck and build.
+**[MediaPipe Pose Annotation](https://github.com/DuckyMaster546/mediapipe-pose-annotation)**
+- Co-author of *Viability of Automating Annotation Through MediaPipe's Effectiveness on Pose Points Model Accuracy*, *Journal of Student Research*, Vol. 14, Issue 1 (2025).
+- Refactored the original notebooks into a typed `src/pose_annotation/` package with a CLI and pytest suite, and reproduced the paper's annotation metrics.
 
 **[VEX High Stakes · Team 19359A](https://github.com/DuckyMaster546/vex_highstakes_19359A)** — co-developed by Daksh Jain ([@DuckyMaster546](https://github.com/DuckyMaster546)) and Akshat Sehgal ([@the-akze](https://github.com/the-akze))
 - Early-season robot code (Aug–Nov 2024): initial project upload, tracking-wheel configuration, intake and clamp code, a chassis fix, and doinker, intake lift and wall stake functions.
 - Wrote the repository documentation: hardware and port map, PID constants, driver controls, and an autonomous route breakdown with LemLib route exports for visualization.
 
-**[MediaPipe Pose Annotation](https://github.com/DuckyMaster546/mediapipe-pose-annotation)**
-- Co-author of *Viability of Automating Annotation Through MediaPipe's Effectiveness on Pose Points Model Accuracy*, *Journal of Student Research*, Vol. 14, Issue 1 (2025).
-- Refactored the original notebooks into a typed `src/pose_annotation/` package with a CLI and pytest suite, and reproduced the paper's annotation metrics.
+**[FTC Into the Deep · Road Runner](https://github.com/DuckyMaster546/FTC-CyberTech-IntoTheDeepRR)** (CyberTech, with [@aditya-v0921](https://github.com/aditya-v0921) and Aadith)
+- Authored the Road Runner 1.0.1 rewrite on FTC SDK 10.1.1, including mecanum drive setup, three-dead-wheel odometry tuning, and TeleOp controls.
+- Built the `MeepMeep` 4-specimen and 4-sample path-planning simulations and the `CompDay` competition autonomous OpModes, following the earlier [FTC-CyberTech-IntoTheDeep](https://github.com/DuckyMaster546/FTC-CyberTech-IntoTheDeep) season repo.
+
+**[Bruin Recruiting Hub](https://github.com/dxx-912/UBS-Club-Hub)** (with Daniel Xing)
+- Built the Phase 3 Instagram sync ([PR #1](https://github.com/dxx-912/UBS-Club-Hub/pull/1), merged): each pipeline run reads clubs' recent public posts through Meta's Business Discovery API (Instagram Graph API) and sends them through the same extraction, dedupe and pending-review flow as websites.
+- Handled personal, private and missing accounts as skipped rather than failed, and kept the access token out of URLs and logs.
+- Added 18 tests for the Instagram client, handle normalization and error handling; the suite passed 111 tests with lint, typecheck and build.
 
 **[Smart Irrigation](https://github.com/DuckyMaster546/Smart-Irrigation)**
 - Developed the code and logic for sensor integration, and edited the demo video (per the [Devpost page](https://devpost.com/software/smart-irrigation-u3jm96)).
