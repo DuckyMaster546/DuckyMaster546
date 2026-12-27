@@ -2,7 +2,7 @@
 
 B.S. Computer Science & Engineering @ UCLA, Class of 2030. Based in Los Angeles.
 
-Software Engineering Intern at Promaxo · Analyst at Bruin Sports Analytics · Founder of SmartBins
+Analyst at Bruin Sports Analytics · Founder of SmartBins
 
 🔭 Currently working on [Phantom Jams on the 405](https://github.com/DuckyMaster546/phantom-jams-405), research on stop-and-go traffic waves on I-405 through the Sepulveda Pass.
 
