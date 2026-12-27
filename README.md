@@ -15,3 +15,5 @@ Software Engineering Intern at Promaxo · Analyst at Bruin Sports Analytics · F
 **Languages:** Python · C++ · Java · JavaScript · SQL
 
 **Tools & libraries:** Git · Jupyter · OpenCV · MediaPipe · TensorFlow Lite · NumPy · pandas · matplotlib
+
+Reach out! [LinkedIn](https://www.linkedin.com/in/dkshjain/) | [Instagram](https://www.instagram.com/dksh_jain/) | dakshjain@ucla.edu
