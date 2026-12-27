@@ -41,6 +41,10 @@ Analyst at Bruin Sports Analytics · Founder of SmartBins
 **[Smart Irrigation](https://github.com/DuckyMaster546/Smart-Irrigation)**
 - Developed the code and logic for sensor integration, and edited the demo video (per the [Devpost page](https://devpost.com/software/smart-irrigation-u3jm96)).
 
+## Open-source templates
+
+- [**Digital Hearth Template**](https://github.com/DuckyMaster546/digital-hearth-template) — Open-source template for a private web hub for a couple or loved ones, built with TanStack Start, Supabase, and Vercel.
+
 ## Tools
 
 Python · C++ · Java · JavaScript · SQL · Git · Jupyter · NumPy · pandas · matplotlib · OpenCV · MediaPipe · TensorFlow · Next.js · Supabase · Arduino · PROS · LemLib
