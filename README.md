@@ -2,7 +2,7 @@
 
 B.S. Computer Science & Engineering student at UCLA, Class of 2030. I work on traffic simulation, computer vision benchmarks, and embedded robotics.
 
-- **Traffic and control simulation:** finding stop-and-go waves on I-405 through the Sepulveda Pass in Caltrans PeMS loop-detector data, and testing whether bilateral vehicle control damps them.
+- **Traffic and control simulation:** an NGSIM US-101–calibrated traffic simulator for phantom (stop-and-go) jams, testing whether a small share of cloud-connected automated vehicles can smooth them under realistic conditions.
 - **Applied ML and computer vision:** benchmarking MediaPipe's automated pose annotations against manual MPII labels, co-authored and published in the *Journal of Student Research* (2025).
 - **Embedded robotics and web tools:** PROS/LemLib and Road Runner competition robot code, an Arduino irrigation controller, and a Next.js recruiting calendar for UCLA business clubs.
 
@@ -12,7 +12,7 @@ Analyst at Bruin Sports Analytics · Founder of SmartBins
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**Phantom Jams on the 405**](https://github.com/DuckyMaster546/phantom-jams-405) | Ring-road simulation and PeMS wave-detection pipeline for backward-moving stop-and-go waves on I-405. In the 30-car demo, one car starting 0.8 m/s slower produces jam waves moving upstream at −13.69 km/h; switching to bilateral control cuts the speed spread from 16.66 to 0.01 km/h. Real-data, incident-filtered results are pending CHP incident logs. | Python, NumPy, pandas, matplotlib |
+| [**Phantom Jams**](https://github.com/DuckyMaster546/phantom-jams) · [live](https://duckymaster546.github.io/phantom-jams/) · [paper](https://github.com/DuckyMaster546/phantom-jams/blob/main/paper/phantom_jams_405.pdf) | NGSIM US-101–calibrated traffic simulator for phantom (stop-and-go) jams and connected-AV control. On a US-101-matched 2-lane bottleneck, 10% Cloud Look-Ahead AVs add `+74.5 ± 48.5 veh/h` throughput and halve the peak upstream slowdown (`32.2 → 15.2 km/h`); the gain holds under a 10 s cloud delay and 30% dropped updates. Simulation only, one corridor and dataset; 2% and 5% AV shares show no significant gain. 0 collisions across all runs. | Python, NumPy, pandas, matplotlib |
 | [**MediaPipe Pose Annotation**](https://github.com/DuckyMaster546/mediapipe-pose-annotation) | Code for my co-authored JSR 2025 paper comparing MediaPipe pose keypoints with manual MPII annotations. Reproduces the paper's metrics (point variance 1,432,488.95, MSE 46,209.32, 98.85% error rate at 50 px) and adds a per-joint view: 29.19% of joints are more than 50 px off. | Python, MediaPipe, TensorFlow/Keras |
 | [**Bruin Recruiting Hub**](https://github.com/dxx-912/UBS-Club-Hub) · [live](https://ubs-club-hub.vercel.app/) | Recruiting events and deadlines for UCLA business clubs in one calendar, fed by website, Google Form and Instagram sources through an admin review queue. Team project with Daniel Xing. | Next.js, Supabase, Instagram Graph API |
 | [**UCLA Course Planner**](https://github.com/DuckyMaster546/ucla-course-planner) · [live](https://ucla-course-planner.vercel.app/) | Open-source, interactive degree planner for UCLA Samueli Engineering students covering all 10 majors, with freshman and transfer paths, minors, study abroad, and what-if scenarios. One shared planning engine powers the web app, a CLI, and a stateless MCP server that lets AI assistants like Claude, ChatGPT, Gemini, and Grok help plan. Unofficial; not affiliated with UCLA. | TypeScript, Next.js |
@@ -50,4 +50,4 @@ Analyst at Bruin Sports Analytics · Founder of SmartBins
 
 Python · C++ · Java · JavaScript · SQL · Git · Jupyter · NumPy · pandas · matplotlib · OpenCV · MediaPipe · TensorFlow · Next.js · Supabase · Arduino · PROS · LemLib
 
-[LinkedIn](https://www.linkedin.com/in/dkshjain/) · [Instagram](https://www.instagram.com/dksh_jain/) · dakshjain@ucla.edu
+[LinkedIn](https://www.linkedin.com/in/dkshjain/) · [ORCID](https://orcid.org/0009-0009-6028-9532) · [Instagram](https://www.instagram.com/dksh_jain/) · dakshjain@ucla.edu
